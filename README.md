@@ -1,2 +1,13 @@
-# okx-radar-15m-lab
-Independent 15-minute OKX public-market shadow research; no trading or account access.
+# OKX 15-minute radar — independent shadow research
+
+This standalone public-market research experiment is isolated from the existing scheduled-tasks repository, original screening rules, and notification systems. It uses no OKX authentication, account data, trading keys, orders, financial operations, paid runner, or private information. The copied V3.3 engine is unchanged (source blob `eb9f1ef18844cf39f883e9446364695d9da2b7c7`); 1,000,000 USDT minimum 24h confirmed quote turnover, six final grade groups, and strict liquidity gates remain fixed. The lab pins policy revision 0; it does not automatically copy or change the production policy.
+
+- Scheduled standard Ubuntu runner at minutes 03, 18, 33 and 48 UTC every hour. GitHub may delay/drop scheduled runs; this is 15-minute target cadence, not tick-level real-time.
+- Validates complete output against final per-contract grades and six summary groups. No promotion of base A/B/C; exact fresh 15m confirmed close and liquidity approval required.
+- Dedicated `radar-state` branch stores public market research event keys, previous baseline, gap notices, and matured outcomes. On first scan or scan gap, do not call an unverified candidate new. Never replay a close or repeat a continuing A. The workflow token writes only the independent state branch; no production repo writes.
+- Each genuinely newly confirmed A research episode is tagged with direction/horizon (6/24/72 hours). Evaluate direction and adverse/favorable movement using exact confirmed future 15m interval starting at the first next open strictly after scan completion. Missing/unconfirmed windows remain unknown; overlapping observations excluded from descriptive directional statistics. An A grade is a rule label, not a probability or trade instruction; no costs, funding, slippage, liquidation, account returns, or guaranteed predictions are modeled.
+- Shadow mode only. No mobile alert, issue creation, external push, or trading. Existing hourly radar remains active until operational and notification acceptance is verified. Public market data and code only; never commit private plans, holdings or credentials.
+
+## Verification
+
+`python -m unittest -v test_radar_lab.py`: synthetic fixtures explicitly for regression testing only, not market signals. Actual market evidence comes only from completed official OKX scans. Scheduled jobs log `V3_SUMMARY`, per-contract `V3_RESULT`, `LAB_SUMMARY`, and `LAB_NEW_A` only when newly verified research events exist. State is persisted before any later alert integration. No Actions artifact or cache storage is requested; concise output is kept in ordinary run logs and the public state branch. Check actual run history and state for gaps rather than treating scheduled status as proof of coverage.
