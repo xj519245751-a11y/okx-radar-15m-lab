@@ -1,0 +1,10 @@
+{
+  "schema": "radar-lab-state-v1",
+  "last_bar": null,
+  "last_run": null,
+  "previous": {},
+  "active": {},
+  "seen": {},
+  "events": [],
+  "cycles": []
+}
