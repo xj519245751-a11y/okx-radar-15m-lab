@@ -1,0 +1,70 @@
+name: OKX fixed-cohort historical model research
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: okx-model-research
+  cancel-in-progress: false
+jobs:
+  model-research:
+    name: Research ${{ matrix.cohort }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - cohort: q1
+            symbols: '["APE-USDT-SWAP","VIRTUAL-USDT-SWAP","ZETA-USDT-SWAP","BOME-USDT-SWAP","AR-USDT-SWAP","TRB-USDT-SWAP"]'
+          - cohort: q2
+            symbols: '["MORPHO-USDT-SWAP","BARD-USDT-SWAP","PROS-USDT-SWAP","NIGHT-USDT-SWAP","ETHFI-USDT-SWAP","EGLD-USDT-SWAP"]'
+          - cohort: q3
+            symbols: '["WET-USDT-SWAP","DASH-USDT-SWAP","ICP-USDT-SWAP","ENSO-USDT-SWAP","OP-USDT-SWAP","AVAX-USDT-SWAP"]'
+          - cohort: q4
+            symbols: '["ARB-USDT-SWAP","PUMP-USDT-SWAP","KAT-USDT-SWAP","TRUMP-USDT-SWAP","DOGE-USDT-SWAP","ZEC-USDT-SWAP"]'
+    env:
+      LAB_COHORT: ${{ matrix.cohort }}
+      LAB_SYMBOLS: ${{ matrix.symbols }}
+      LAB_FIXED_CUTOFF: '2026-12-22T11:45:00+00:00'
+    steps:
+      - name: Checkout unchanged independent lab engine
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run existing engine assertions and fixed 60-day research
+        run: |
+          python - <<'PY'
+          import datetime as dt, json, os, time, types
+          from pathlib import Path
+          import okx_radar_engine as engine
+          cfg = dict(engine.DEFAULTS)
+          cfg.update(mode='model_backtest', symbols=json.loads(os.environ['LAB_SYMBOLS']),
+                     backtest_days=60, min_quote_volume=1000000, volume_bar='15m',
+                     bar='4H', signal='all', hist_count=3, deep_limit=0,
+                     request_id='lab-model-'+os.environ['GITHUB_RUN_ID']+'-'+os.environ['LAB_COHORT'])
+          # Isolate a frozen research cutoff in the imported module only.
+          # No changes to the engine file, system clock, live scan, or production filters.
+          frozen = dt.datetime.fromisoformat(os.environ['LAB_FIXED_CUTOFF']).timestamp()
+          engine.time = types.SimpleNamespace(time=lambda: frozen, sleep=time.sleep)
+          print('LAB_MODEL_MANIFEST',json.dumps({'cohort':os.environ['LAB_COHORT'],
+              'selection':'six evenly spaced by current 24h turnover in each of four quartiles of 140 warmed contracts from scan 51051677245; selected before replay outputs; current-active selection bias',
+              'symbols':cfg['symbols'],'cutoff':os.environ['LAB_FIXED_CUTOFF'],
+              'mode':'shadow historical model comparison, no quote gate, no full V3.3 validation, no live grading or trading'}),flush=True)
+          engine.selftest()
+          engine.run_multi_backtest(cfg)
+          report = json.loads(Path('radar-result.json').read_text())
+          assert report['history_cutoff_utc'] == dt.datetime.fromtimestamp(frozen,dt.timezone.utc).isoformat()
+          assert report['config']['mode']=='model_backtest'
+          assert set(report['requested_symbols'])==set(cfg['symbols'])
+          for row in report['records']:
+              for model,groups in row['events'].items():
+                  for group,events in groups.items():
+                      held = [e for e in events if e['segment']=='later_holdout']
+                      if held:
+                          print('LAB_MODEL_HOLDOUT',json.dumps({'cohort':os.environ['LAB_COHORT'],'symbol':row['instId'],
+                              'model':model,'group':group,'observations':[{'signal_close_utc':e['signal_close_utc'],
+                              'exit_utc':e['exit_utc'],'directional_pct':e['directional_return_pct'],
+                              'adverse_pct':e['max_adverse_pct']} for e in held]},allow_nan=False),flush=True)
+          PY
