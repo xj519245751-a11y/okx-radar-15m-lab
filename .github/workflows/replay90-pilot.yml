@@ -1,0 +1,23 @@
+name: OKX 90-day historical replay pilot
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/replay90-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        symbol: [APE-USDT-SWAP, MORPHO-USDT-SWAP, DASH-USDT-SWAP, DOGE-USDT-SWAP]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python research/replay90.py "${{ matrix.symbol }}"
