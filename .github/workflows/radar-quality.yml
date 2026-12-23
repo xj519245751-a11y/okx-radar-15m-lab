@@ -1,0 +1,50 @@
+name: OKX prospective candidate quality and scan health
+on:
+  schedule:
+    - cron: '27 4,10,16,22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/radar-quality.yml'
+permissions:
+  contents: write
+concurrency:
+  group: okx-quality-review
+  cancel-in-progress: false
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout independent research code
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read verified research cohorts and scan ledger
+        uses: actions/checkout@v4
+        with:
+          ref: radar-state
+          path: state-repo
+          persist-credentials: false
+      - name: Checkout isolated quality results branch
+        uses: actions/checkout@v4
+        with:
+          ref: quality-state
+          path: quality-repo
+          persist-credentials: true
+      - name: Run regression tests
+        run: |
+          python -m py_compile lab_quality.py
+          python -m unittest -v test_lab_quality.py test_lab_migration.py test_radar_lab.py
+      - name: Evaluate matured candidate observations and scan coverage
+        run: python -u lab_quality.py review --run-id "$GITHUB_RUN_ID"
+      - name: Persist public research only on quality-state
+        run: |
+          git -C quality-repo config user.name 'github-actions[bot]'
+          git -C quality-repo config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C quality-repo add quality-events.json quality-report.json
+          if ! git -C quality-repo diff --cached --quiet; then
+            git -C quality-repo commit -m "Prospective quality research run $GITHUB_RUN_ID"
+            git -C quality-repo push origin HEAD:quality-state
+          fi

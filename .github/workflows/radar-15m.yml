@@ -29,8 +29,8 @@ jobs:
           persist-credentials: true
       - name: Compile and run isolated assertions
         run: |
-          python -m py_compile okx_radar_engine.py radar_lab.py lab_digest.py lab_weekly.py
-          python -m unittest -v test_radar_lab.py test_lab_migration.py
+          python -m py_compile okx_radar_engine.py radar_lab.py lab_digest.py lab_weekly.py lab_quality.py
+          python -m unittest -v test_radar_lab.py test_lab_migration.py test_lab_quality.py
       - name: Prepare read-only public market request
         run: python radar_lab.py --prepare --run-id "$GITHUB_RUN_ID"
       - name: Load only bounded independent lab policy
@@ -43,12 +43,16 @@ jobs:
         run: python -u radar_lab.py --run-id "$GITHUB_RUN_ID"
       - name: Verify and serialize current A/B candidates
         run: python -u lab_digest.py --run-id "$GITHUB_RUN_ID" --head-sha "$GITHUB_SHA" --event "$GITHUB_EVENT_NAME"
+      - name: Capture prospective review cohort (nonblocking research)
+        continue-on-error: true
+        run: python -u lab_quality.py capture --run-id "$GITHUB_RUN_ID"
       - name: Persist state only in independent state branch
         run: |
           git -C state-repo config user.name 'github-actions[bot]'
           git -C state-repo config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C state-repo add state.json
           if [ -f state-repo/latest-digest.json ]; then git -C state-repo add latest-digest.json; fi
+          if [ -f state-repo/quality-cohorts.json ]; then git -C state-repo add quality-cohorts.json; fi
           if ! git -C state-repo diff --cached --quiet; then
             git -C state-repo commit -m "Research state run $GITHUB_RUN_ID"
             git -C state-repo push origin HEAD:radar-state
