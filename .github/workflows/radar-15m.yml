@@ -2,6 +2,8 @@ name: OKX radar scan and verified A/B digest
 on:
   schedule:
     - cron: '3,18,33,48 * * * *'
+    # Beijing 05:25/05:45, 11:25/11:45, 17:25/17:45, 23:25/23:45.
+    - cron: '25,45 3,9,15,21 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -9,6 +11,7 @@ on:
       - '.github/workflows/radar-15m.yml'
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: okx-radar-shadow
   cancel-in-progress: false
@@ -29,24 +32,36 @@ jobs:
           persist-credentials: true
       - name: Compile and run isolated assertions
         run: |
-          python -m py_compile okx_radar_engine.py radar_lab.py lab_digest.py lab_weekly.py lab_quality.py
-          python -m unittest -v test_radar_lab.py test_lab_migration.py test_lab_quality.py
+          python -m py_compile okx_radar_engine.py radar_lab.py lab_digest.py lab_weekly.py lab_quality.py lab_guard.py
+          python -m unittest -v test_radar_lab.py test_lab_migration.py test_lab_quality.py test_lab_guard.py
+      - name: Check pre-review backup freshness and source run
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u lab_guard.py
       - name: Prepare read-only public market request
+        if: steps.guard.outputs.run_scan == 'true'
         run: python radar_lab.py --prepare --run-id "$GITHUB_RUN_ID"
       - name: Load only bounded independent lab policy
+        if: steps.guard.outputs.run_scan == 'true'
         run: |
           if [ -f state-repo/policy.json ]; then cp state-repo/policy.json okx-radar-policy.json; fi
           python -c 'import okx_radar_engine as e; e.read_evo_policy()'
       - name: Run unchanged V3.3 strict public-market engine
+        if: steps.guard.outputs.run_scan == 'true'
         run: python -u okx_radar_engine.py
       - name: Validate, deduplicate and track matured research events
+        if: steps.guard.outputs.run_scan == 'true'
         run: python -u radar_lab.py --run-id "$GITHUB_RUN_ID"
       - name: Verify and serialize current A/B candidates
+        if: steps.guard.outputs.run_scan == 'true'
         run: python -u lab_digest.py --run-id "$GITHUB_RUN_ID" --head-sha "$GITHUB_SHA" --event "$GITHUB_EVENT_NAME"
       - name: Capture prospective review cohort (nonblocking research)
+        if: steps.guard.outputs.run_scan == 'true'
         continue-on-error: true
         run: python -u lab_quality.py capture --run-id "$GITHUB_RUN_ID"
       - name: Persist state only in independent state branch
+        if: steps.guard.outputs.run_scan == 'true'
         run: |
           git -C state-repo config user.name 'github-actions[bot]'
           git -C state-repo config user.email '41898282+github-actions[bot]@users.noreply.github.com'
