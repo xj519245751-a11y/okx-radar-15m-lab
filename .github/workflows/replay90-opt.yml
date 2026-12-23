@@ -1,0 +1,45 @@
+name: OKX 90-day fixed candidate comparison
+on:
+  push:
+    branches: ['research/replay90-opt-20261223']
+    paths:
+      - '.github/workflows/replay90-opt.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: replay90-opt
+  cancel-in-progress: false
+jobs:
+  replay:
+    name: replay (${{ matrix.symbol }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        symbol: ["APE-USDT-SWAP","DASH-USDT-SWAP","DOGE-USDT-SWAP","MORPHO-USDT-SWAP","ONE-USDT-SWAP","OPN-USDT-SWAP","BABY-USDT-SWAP","CRO-USDT-SWAP","MAGIC-USDT-SWAP","SKY-USDT-SWAP","AIXBT-USDT-SWAP","ZK-USDT-SWAP","TRB-USDT-SWAP","CFX-USDT-SWAP","AR-USDT-SWAP","LAB-USDT-SWAP","EIGEN-USDT-SWAP","PI-USDT-SWAP","IMX-USDT-SWAP","ETHFI-USDT-SWAP","BASED-USDT-SWAP","BSB-USDT-SWAP","NOT-USDT-SWAP","BERA-USDT-SWAP","LA-USDT-SWAP","ATOM-USDT-SWAP","HUMA-USDT-SWAP","MON-USDT-SWAP","PENGU-USDT-SWAP","RESOLV-USDT-SWAP","CC-USDT-SWAP","ENSO-USDT-SWAP","ETC-USDT-SWAP","LAYER-USDT-SWAP","WLFI-USDT-SWAP","INJ-USDT-SWAP","AVAX-USDT-SWAP","ALGO-USDT-SWAP","TAO-USDT-SWAP","AAVE-USDT-SWAP","ADA-USDT-SWAP","BNB-USDT-SWAP","FIL-USDT-SWAP","RIVER-USDT-SWAP","PIEVERSE-USDT-SWAP","ONDO-USDT-SWAP","WLD-USDT-SWAP","XRP-USDT-SWAP","SOL-USDT-SWAP","BTC-USDT-SWAP"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay fixed candidate comparison
+        run: python research/replay90_opt.py "${{ matrix.symbol }}"
+
+  aggregate:
+    name: Aggregate and compare (research only)
+    needs: replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Summarize via run logs (no artifacts)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python research/aggregate_opt90.py
