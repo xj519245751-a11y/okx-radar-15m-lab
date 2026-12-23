@@ -1,8 +1,12 @@
-name: OKX radar 15m shadow research
+name: OKX radar scan and verified A/B digest
 on:
   schedule:
     - cron: '3,18,33,48 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/radar-15m.yml'
 permissions:
   contents: write
 concurrency:
@@ -25,19 +29,26 @@ jobs:
           persist-credentials: true
       - name: Compile and run isolated assertions
         run: |
-          python -m py_compile okx_radar_engine.py radar_lab.py
-          python -m unittest -v test_radar_lab.py
+          python -m py_compile okx_radar_engine.py radar_lab.py lab_digest.py lab_weekly.py
+          python -m unittest -v test_radar_lab.py test_lab_migration.py
       - name: Prepare read-only public market request
         run: python radar_lab.py --prepare --run-id "$GITHUB_RUN_ID"
+      - name: Load only bounded independent lab policy
+        run: |
+          if [ -f state-repo/policy.json ]; then cp state-repo/policy.json okx-radar-policy.json; fi
+          python -c 'import okx_radar_engine as e; e.read_evo_policy()'
       - name: Run unchanged V3.3 strict public-market engine
         run: python -u okx_radar_engine.py
       - name: Validate, deduplicate and track matured research events
         run: python -u radar_lab.py --run-id "$GITHUB_RUN_ID"
+      - name: Verify and serialize current A/B candidates
+        run: python -u lab_digest.py --run-id "$GITHUB_RUN_ID" --head-sha "$GITHUB_SHA" --event "$GITHUB_EVENT_NAME"
       - name: Persist state only in independent state branch
         run: |
           git -C state-repo config user.name 'github-actions[bot]'
           git -C state-repo config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C state-repo add state.json
+          if [ -f state-repo/latest-digest.json ]; then git -C state-repo add latest-digest.json; fi
           if ! git -C state-repo diff --cached --quiet; then
             git -C state-repo commit -m "Research state run $GITHUB_RUN_ID"
             git -C state-repo push origin HEAD:radar-state

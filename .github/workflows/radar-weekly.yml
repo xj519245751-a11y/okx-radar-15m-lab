@@ -1,0 +1,42 @@
+name: OKX weekly bounded research (independent lab)
+on:
+  schedule:
+    - cron: '5 1 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: okx-radar-shadow
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: radar-state
+          path: state-repo
+          persist-credentials: true
+      - name: Verify isolated assertions
+        run: |
+          python -m py_compile okx_radar_engine.py lab_weekly.py
+          python -m unittest -v test_radar_lab.py test_lab_migration.py
+      - name: Prepare fixed 12-contract 60-day bounded research
+        run: python lab_weekly.py --run-id "$GITHUB_RUN_ID" --prepare
+      - name: Run existing historical research with no live transactions
+        run: python -u okx_radar_engine.py
+      - name: Independently recheck eligibility and serialize outcome
+        run: python -u lab_weekly.py --run-id "$GITHUB_RUN_ID" --head-sha "$GITHUB_SHA"
+      - name: Persist only lab policy and weekly research checkpoint
+        run: |
+          git -C state-repo config user.name 'github-actions[bot]'
+          git -C state-repo config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C state-repo add policy.json weekly-evolution.json
+          if ! git -C state-repo diff --cached --quiet; then
+            git -C state-repo commit -m "Independent weekly research $GITHUB_RUN_ID"
+            git -C state-repo push origin HEAD:radar-state
+          fi
