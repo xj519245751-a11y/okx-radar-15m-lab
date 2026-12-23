@@ -1,0 +1,28 @@
+{
+  "schema": "okx-quality-report-v1",
+  "run_id": "51330733774",
+  "as_of_utc": "2026-12-23T12:20:34.699000+00:00",
+  "health": {
+    "expected_15m_slots_last_24h": 96,
+    "observed_15m_slots": 5,
+    "missing_15m_slots": 91,
+    "coverage_fraction": 0.052083333333333336,
+    "latest_confirmed_close_utc": "2026-12-23T12:00:00+00:00",
+    "latest_scan_age_minutes": 20.6,
+    "status": "recent_scan",
+    "expected_review_slots_last_24h": 4,
+    "captured_review_slots": 0,
+    "missing_review_slots": 4
+  },
+  "maturity": {
+    "query_groups": 0,
+    "deferred_query_groups": 0,
+    "new_evaluated": 0
+  },
+  "cohorts": 0,
+  "events": 0,
+  "overlap_excluded": 0,
+  "descriptive_stats": {},
+  "ranking_comparison": {},
+  "limits": "prospective sample of latest valid scheduled scans before review slots, not proof of GPT delivery; max 12 A, top 3 B and deterministic sample of up to 3 remaining B per group; one-hour and 6/24/72-hour group horizons; 45-day rolling observation; no cost/funding/slippage or actual trading; cross-symbol correlation and selection bias; no automatic grade or ranking changes; missing data unknown"
+}
