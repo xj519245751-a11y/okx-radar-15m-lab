@@ -1,0 +1,391 @@
+{
+  "schema": "okx-lab-weekly-v1",
+  "run_id": "52071442301",
+  "head_sha": "932414df5577c608890dc2478c77f74b9d8fb36c",
+  "status": "no promotion; fresh checkpoint recorded",
+  "policy_changed": true,
+  "before_policy": {
+    "schema": "bounded-a-filter-v1",
+    "revision": 0,
+    "groups": {},
+    "last_epoch_end": null
+  },
+  "after_policy": {
+    "schema": "bounded-a-filter-v1",
+    "revision": 0,
+    "groups": {},
+    "last_epoch_end": "2026-12-17T00:00:00+00:00"
+  },
+  "decision": {
+    "groups": {
+      "long_up": {
+        "champion_filters": [],
+        "champion": [
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          }
+        ],
+        "selected": null,
+        "checks": [],
+        "promote": false
+      },
+      "long_down": {
+        "champion_filters": [],
+        "champion": [
+          {
+            "sample": 6,
+            "positive": 4,
+            "negative": 2,
+            "flat": 0,
+            "direction_accuracy": 0.6666666666666666,
+            "median_directional_pct": 1.319754025313552,
+            "mean_directional_pct": 0.24634023174791939,
+            "median_max_adverse_pct": -1.9662099034568725,
+            "mean_positive_directional_pct": 2.5722584902952734,
+            "mean_negative_magnitude_pct": 4.405496285346788,
+            "directional_payoff_ratio": 0.583874851705338,
+            "worst_observed_adverse_pct": -8.710001434926106
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          }
+        ],
+        "selected": null,
+        "checks": [],
+        "promote": false
+      },
+      "medium_up": {
+        "champion_filters": [],
+        "champion": [
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          }
+        ],
+        "selected": null,
+        "checks": [],
+        "promote": false
+      },
+      "medium_down": {
+        "champion_filters": [],
+        "champion": [
+          {
+            "sample": 5,
+            "positive": 2,
+            "negative": 3,
+            "flat": 0,
+            "direction_accuracy": 0.4,
+            "median_directional_pct": -1.0114278208327665,
+            "mean_directional_pct": -0.2777318725561684,
+            "median_max_adverse_pct": -2.4057925879788167,
+            "mean_positive_directional_pct": 2.3597931493261557,
+            "mean_negative_magnitude_pct": 2.0360818871443844,
+            "directional_payoff_ratio": 1.1589873492935876,
+            "worst_observed_adverse_pct": -6.956916099773247
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          }
+        ],
+        "selected": null,
+        "checks": [],
+        "promote": false
+      },
+      "short_up": {
+        "champion_filters": [],
+        "champion": [
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          },
+          {
+            "sample": 0,
+            "positive": 0,
+            "negative": 0,
+            "flat": 0,
+            "direction_accuracy": null,
+            "median_directional_pct": null,
+            "mean_directional_pct": null,
+            "median_max_adverse_pct": null,
+            "mean_positive_directional_pct": null,
+            "mean_negative_magnitude_pct": null,
+            "directional_payoff_ratio": null,
+            "worst_observed_adverse_pct": null
+          }
+        ],
+        "selected": null,
+        "checks": [],
+        "promote": false
+      },
+      "short_down": {
+        "champion_filters": [],
+        "champion": [
+          {
+            "sample": 9,
+            "positive": 6,
+            "negative": 3,
+            "flat": 0,
+            "direction_accuracy": 0.6666666666666666,
+            "median_directional_pct": 0.09342883836811477,
+            "mean_directional_pct": 0.049964633666281046,
+            "median_max_adverse_pct": -0.98381877022653,
+            "mean_positive_directional_pct": 0.8951041826916528,
+            "mean_negative_magnitude_pct": 1.6403144643844625,
+            "directional_payoff_ratio": 0.5456905990447056,
+            "worst_observed_adverse_pct": -3.2382729211087424
+          },
+          {
+            "sample": 5,
+            "positive": 2,
+            "negative": 3,
+            "flat": 0,
+            "direction_accuracy": 0.4,
+            "median_directional_pct": -1.5498575498575473,
+            "mean_directional_pct": -1.1825082067180581,
+            "median_max_adverse_pct": -1.6752136752136826,
+            "mean_positive_directional_pct": 2.7479560596695656,
+            "mean_negative_magnitude_pct": 3.80281771764314,
+            "directional_payoff_ratio": 0.722610512441984,
+            "worst_observed_adverse_pct": -6.549885757806551
+          },
+          {
+            "sample": 2,
+            "positive": 1,
+            "negative": 1,
+            "flat": 0,
+            "direction_accuracy": 0.5,
+            "median_directional_pct": 0.3261051011452021,
+            "mean_directional_pct": 0.3261051011452021,
+            "median_max_adverse_pct": -1.3912255955955577,
+            "mean_positive_directional_pct": 1.128854625550657,
+            "mean_negative_magnitude_pct": 0.4766444232602529,
+            "directional_payoff_ratio": 2.3683370044052534,
+            "worst_observed_adverse_pct": -2.3832221163012424
+          }
+        ],
+        "selected": null,
+        "checks": [],
+        "promote": false
+      }
+    },
+    "fresh_epoch": true,
+    "complete": true,
+    "promotion": false,
+    "checkpoint_changed": true,
+    "before_policy": {
+      "schema": "bounded-a-filter-v1",
+      "revision": 0,
+      "groups": {},
+      "last_epoch_end": null
+    },
+    "next_policy": {
+      "schema": "bounded-a-filter-v1",
+      "revision": 0,
+      "groups": {},
+      "last_epoch_end": "2026-12-17T00:00:00+00:00"
+    },
+    "limitations": "Only candle-reconstructable V3.3 A subsets; actual historical bid/ask and timestamps unverified. Filters never broaden A. Three chronological partitions, no exit crossing boundary; correlated events and fixed cohort, no fill/cost/portfolio simulation. Not a forecast probability.",
+    "engine": "V3.5-evolution",
+    "config": {
+      "bar": "4H",
+      "min_quote_volume": 1000000,
+      "signal": "all",
+      "symbols": [
+        "ADA-USDT-SWAP",
+        "ASTER-USDT-SWAP",
+        "BCH-USDT-SWAP",
+        "BTC-USDT-SWAP",
+        "DOGE-USDT-SWAP",
+        "DOOD-USDT-SWAP",
+        "ETH-USDT-SWAP",
+        "HOME-USDT-SWAP",
+        "LINK-USDT-SWAP",
+        "SOL-USDT-SWAP",
+        "XRP-USDT-SWAP",
+        "ZEC-USDT-SWAP"
+      ],
+      "mode": "evolution_backtest",
+      "deep_limit": 0,
+      "hist_count": 3,
+      "volume_bar": "15m",
+      "backtest_days": 60,
+      "request_id": "lab-weekly-52071442301"
+    },
+    "window_start_utc": "2026-10-18T00:00:00+00:00",
+    "validation1_start_utc": "2026-11-19T00:00:00+00:00",
+    "validation2_start_utc": "2026-12-03T00:00:00+00:00",
+    "epoch_end_utc": "2026-12-17T00:00:00+00:00",
+    "history_cutoff_utc": "2026-12-27T06:45:00+00:00",
+    "successful_symbols": 12,
+    "failed_symbols": 0,
+    "required_cohort": [
+      "ADA-USDT-SWAP",
+      "ASTER-USDT-SWAP",
+      "BCH-USDT-SWAP",
+      "BTC-USDT-SWAP",
+      "DOGE-USDT-SWAP",
+      "DOOD-USDT-SWAP",
+      "ETH-USDT-SWAP",
+      "HOME-USDT-SWAP",
+      "LINK-USDT-SWAP",
+      "SOL-USDT-SWAP",
+      "XRP-USDT-SWAP",
+      "ZEC-USDT-SWAP"
+    ],
+    "quote_status": "UNVERIFIED",
+    "full_live_v33_validation": false
+  },
+  "finished_utc": "2026-12-27T07:00:45.610908+00:00",
+  "limits": "research only; historic quote status unverified; cannot broaden A; no production writes, fees, trading, or guarantee"
+}
