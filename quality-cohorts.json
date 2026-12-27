@@ -1596,6 +1596,277 @@
           "quote_volume_24h": 5592077.99367
         }
       ]
+    },
+    "1798365600000": {
+      "cutoff_utc": "2026-12-27T10:00:00+00:00",
+      "source_run": "52081679308",
+      "source_head_sha": "932414df5577c608890dc2478c77f74b9d8fb36c",
+      "finished_utc": "2026-12-27T08:32:47.127000+00:00",
+      "snapshot_utc": "2026-12-27T08:30:21.508000+00:00",
+      "close_utc": "2026-12-27T08:30:00+00:00",
+      "policy_revision": 0,
+      "counts": {
+        "short_up": {
+          "verified_A": 0,
+          "verified_B": 47,
+          "sampled_A": 0,
+          "priority_B": 3,
+          "comparison_B": 3
+        },
+        "short_down": {
+          "verified_A": 0,
+          "verified_B": 26,
+          "sampled_A": 0,
+          "priority_B": 3,
+          "comparison_B": 3
+        },
+        "medium_up": {
+          "verified_A": 0,
+          "verified_B": 32,
+          "sampled_A": 0,
+          "priority_B": 3,
+          "comparison_B": 3
+        },
+        "medium_down": {
+          "verified_A": 0,
+          "verified_B": 31,
+          "sampled_A": 0,
+          "priority_B": 3,
+          "comparison_B": 3
+        },
+        "long_up": {
+          "verified_A": 0,
+          "verified_B": 27,
+          "sampled_A": 0,
+          "priority_B": 3,
+          "comparison_B": 3
+        },
+        "long_down": {
+          "verified_A": 0,
+          "verified_B": 27,
+          "sampled_A": 0,
+          "priority_B": 3,
+          "comparison_B": 3
+        }
+      },
+      "rows": [
+        {
+          "symbol": "TIA-USDT-SWAP",
+          "group": "short_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 1825894.8726
+        },
+        {
+          "symbol": "PIEVERSE-USDT-SWAP",
+          "group": "short_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 95150333.5664
+        },
+        {
+          "symbol": "SAHARA-USDT-SWAP",
+          "group": "short_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 14807041.82331
+        },
+        {
+          "symbol": "BAT-USDT-SWAP",
+          "group": "short_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 2246911.0125
+        },
+        {
+          "symbol": "XPL-USDT-SWAP",
+          "group": "short_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 5126568.3428
+        },
+        {
+          "symbol": "USELESS-USDT-SWAP",
+          "group": "short_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 10075351.4056
+        },
+        {
+          "symbol": "API3-USDT-SWAP",
+          "group": "short_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 3225783.7841
+        },
+        {
+          "symbol": "TRUTH-USDT-SWAP",
+          "group": "short_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 5752825.3516999995
+        },
+        {
+          "symbol": "IMX-USDT-SWAP",
+          "group": "short_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 1287777.02549
+        },
+        {
+          "symbol": "HBAR-USDT-SWAP",
+          "group": "short_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 4036817.6899
+        },
+        {
+          "symbol": "2Z-USDT-SWAP",
+          "group": "short_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 3581689.9112
+        },
+        {
+          "symbol": "ONDO-USDT-SWAP",
+          "group": "short_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 10662166.752
+        },
+        {
+          "symbol": "SAHARA-USDT-SWAP",
+          "group": "medium_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 14807041.82331
+        },
+        {
+          "symbol": "PIEVERSE-USDT-SWAP",
+          "group": "medium_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 95150333.5664
+        },
+        {
+          "symbol": "TIA-USDT-SWAP",
+          "group": "medium_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 1825894.8726
+        },
+        {
+          "symbol": "LAB-USDT-SWAP",
+          "group": "medium_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 1748768.84781
+        },
+        {
+          "symbol": "BARD-USDT-SWAP",
+          "group": "medium_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 1578322.47841
+        },
+        {
+          "symbol": "LIT-USDT-SWAP",
+          "group": "medium_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 14817671.6584
+        },
+        {
+          "symbol": "UP-USDT-SWAP",
+          "group": "medium_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 1551795.4427
+        },
+        {
+          "symbol": "H-USDT-SWAP",
+          "group": "medium_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 1320646.24478
+        },
+        {
+          "symbol": "IMX-USDT-SWAP",
+          "group": "medium_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 1287777.02549
+        },
+        {
+          "symbol": "ZRO-USDT-SWAP",
+          "group": "medium_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 2120841.1576
+        },
+        {
+          "symbol": "AVAX-USDT-SWAP",
+          "group": "medium_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 8207082.7152
+        },
+        {
+          "symbol": "JTO-USDT-SWAP",
+          "group": "medium_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 1929568.4357
+        },
+        {
+          "symbol": "SAHARA-USDT-SWAP",
+          "group": "long_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 14807041.82331
+        },
+        {
+          "symbol": "USELESS-USDT-SWAP",
+          "group": "long_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 10075351.4056
+        },
+        {
+          "symbol": "TAO-USDT-SWAP",
+          "group": "long_up",
+          "kind": "B_priority",
+          "quote_volume_24h": 44953689.6074
+        },
+        {
+          "symbol": "RIVER-USDT-SWAP",
+          "group": "long_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 48875603.1114
+        },
+        {
+          "symbol": "LIT-USDT-SWAP",
+          "group": "long_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 14817671.6584
+        },
+        {
+          "symbol": "CHIP-USDT-SWAP",
+          "group": "long_up",
+          "kind": "B_comparison",
+          "quote_volume_24h": 8370484.065
+        },
+        {
+          "symbol": "UP-USDT-SWAP",
+          "group": "long_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 1551795.4427
+        },
+        {
+          "symbol": "TRUTH-USDT-SWAP",
+          "group": "long_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 5752825.3516999995
+        },
+        {
+          "symbol": "ONDO-USDT-SWAP",
+          "group": "long_down",
+          "kind": "B_priority",
+          "quote_volume_24h": 10662166.752
+        },
+        {
+          "symbol": "MUBARAK-USDT-SWAP",
+          "group": "long_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 2452204.9959
+        },
+        {
+          "symbol": "HBAR-USDT-SWAP",
+          "group": "long_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 4036817.6899
+        },
+        {
+          "symbol": "XPL-USDT-SWAP",
+          "group": "long_down",
+          "kind": "B_comparison",
+          "quote_volume_24h": 5126568.3428
+        }
+      ]
     }
   }
 }
