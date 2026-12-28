@@ -6016,7 +6016,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 1.2818,
+      "horizon_close_price": 1.3667,
+      "directional_pct": 6.623498205648315,
+      "direction_hit": "positive",
+      "max_favorable_pct": 12.825713839912623,
+      "max_adverse_pct": 8.394445311281018,
+      "evaluated_utc": "2026-12-28T02:14:48.019797+00:00"
     },
     "1798149600000|PI-USDT-SWAP|long_up|1": {
       "event_id": "1798149600000|PI-USDT-SWAP|long_up|1",
@@ -6053,7 +6062,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.05541,
+      "horizon_close_price": 0.0562,
+      "directional_pct": 1.4257354268182532,
+      "direction_hit": "positive",
+      "max_favorable_pct": 7.958852192744992,
+      "max_adverse_pct": 1.0647897491427583,
+      "evaluated_utc": "2026-12-28T02:14:47.113152+00:00"
     },
     "1798149600000|BTC-USDT-SWAP|long_up|1": {
       "event_id": "1798149600000|BTC-USDT-SWAP|long_up|1",
@@ -6090,7 +6108,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 48816.6,
+      "horizon_close_price": 49823.0,
+      "directional_pct": 2.061593802108308,
+      "direction_hit": "positive",
+      "max_favorable_pct": 3.8294350692182677,
+      "max_adverse_pct": 0.4215779058762692,
+      "evaluated_utc": "2026-12-28T02:14:40.398571+00:00"
     },
     "1798149600000|BNB-USDT-SWAP|long_up|1": {
       "event_id": "1798149600000|BNB-USDT-SWAP|long_up|1",
@@ -6127,7 +6154,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 461.08,
+      "horizon_close_price": 468.31,
+      "directional_pct": 1.5680576038865413,
+      "direction_hit": "positive",
+      "max_favorable_pct": 3.179491628350828,
+      "max_adverse_pct": 0.6311269194065994,
+      "evaluated_utc": "2026-12-28T02:14:38.584035+00:00"
     },
     "1798149600000|MAGIC-USDT-SWAP|long_up|1": {
       "event_id": "1798149600000|MAGIC-USDT-SWAP|long_up|1",
@@ -6164,7 +6200,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.07283,
+      "horizon_close_price": 0.07712,
+      "directional_pct": 5.890429767952754,
+      "direction_hit": "positive",
+      "max_favorable_pct": 13.126458876836455,
+      "max_adverse_pct": 0.26088150487437733,
+      "evaluated_utc": "2026-12-28T02:14:43.321728+00:00"
     },
     "1798149600000|BSB-USDT-SWAP|long_up|1": {
       "event_id": "1798149600000|BSB-USDT-SWAP|long_up|1",
@@ -6201,7 +6246,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.06515,
+      "horizon_close_price": 0.06039,
+      "directional_pct": -7.306216423637757,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.39907904834994845,
+      "max_adverse_pct": 9.071373752877976,
+      "evaluated_utc": "2026-12-28T02:14:39.479448+00:00"
     },
     "1798149600000|NIGHT-USDT-SWAP|long_down|1": {
       "event_id": "1798149600000|NIGHT-USDT-SWAP|long_down|1",
@@ -6238,7 +6292,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.036251,
+      "horizon_close_price": 0.039762,
+      "directional_pct": -9.685250062067263,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.5379161954153,
+      "max_adverse_pct": 12.573446249758625,
+      "evaluated_utc": "2026-12-28T02:14:46.193049+00:00"
     },
     "1798149600000|MEGA-USDT-SWAP|long_down|1": {
       "event_id": "1798149600000|MEGA-USDT-SWAP|long_down|1",
@@ -6275,7 +6338,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.03652,
+      "horizon_close_price": 0.03628,
+      "directional_pct": 0.6571741511500417,
+      "direction_hit": "positive",
+      "max_favorable_pct": 1.6703176341730575,
+      "max_adverse_pct": 2.5465498357064575,
+      "evaluated_utc": "2026-12-28T02:14:44.209076+00:00"
     },
     "1798149600000|NEAR-USDT-SWAP|long_down|1": {
       "event_id": "1798149600000|NEAR-USDT-SWAP|long_down|1",
@@ -6312,7 +6384,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 2.218,
+      "horizon_close_price": 2.22,
+      "directional_pct": -0.0901713255184955,
+      "direction_hit": "negative",
+      "max_favorable_pct": 2.4346257889990897,
+      "max_adverse_pct": 3.742110009017141,
+      "evaluated_utc": "2026-12-28T02:14:45.106200+00:00"
     },
     "1798149600000|IMX-USDT-SWAP|long_down|1": {
       "event_id": "1798149600000|IMX-USDT-SWAP|long_down|1",
@@ -6349,7 +6430,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.0728,
+      "horizon_close_price": 0.06953,
+      "directional_pct": 4.491758241758259,
+      "direction_hit": "positive",
+      "max_favorable_pct": 6.002747252747254,
+      "max_adverse_pct": 2.6236263736263643,
+      "evaluated_utc": "2026-12-28T02:14:42.419853+00:00"
     },
     "1798149600000|DOT-USDT-SWAP|long_down|1": {
       "event_id": "1798149600000|DOT-USDT-SWAP|long_down|1",
@@ -6386,7 +6476,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.5526,
+      "horizon_close_price": 0.5361,
+      "directional_pct": 2.985884907709002,
+      "direction_hit": "positive",
+      "max_favorable_pct": 4.469779225479542,
+      "max_adverse_pct": 5.410785378212091,
+      "evaluated_utc": "2026-12-28T02:14:41.502273+00:00"
     },
     "1798149600000|ZAMA-USDT-SWAP|long_down|1": {
       "event_id": "1798149600000|ZAMA-USDT-SWAP|long_down|1",
@@ -6423,7 +6522,16 @@
       "hours": 72,
       "reference_open_utc": "2026-12-24T22:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.03072,
+      "horizon_close_price": 0.02953,
+      "directional_pct": 3.873697916666663,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.5338541666666625,
+      "max_adverse_pct": 3.092447916666652,
+      "evaluated_utc": "2026-12-28T02:14:48.921588+00:00"
     },
     "1798192800000|SHIB-USDT-SWAP|short_up|1": {
       "event_id": "1798192800000|SHIB-USDT-SWAP|short_up|1",
@@ -10858,7 +10966,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 1.3192,
+      "horizon_close_price": 1.3667,
+      "directional_pct": 3.6006670709521016,
+      "direction_hit": "positive",
+      "max_favorable_pct": 9.627046694966657,
+      "max_adverse_pct": 4.017586416009699,
+      "evaluated_utc": "2026-12-28T02:14:50.886235+00:00"
     },
     "1798387200000|OL-USDT-SWAP|short_up|1": {
       "event_id": "1798387200000|OL-USDT-SWAP|short_up|1",
@@ -10895,7 +11012,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.002298,
+      "horizon_close_price": 0.002335,
+      "directional_pct": 1.6100957354221013,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.0913838120104415,
+      "max_adverse_pct": 4.43864229765013,
+      "evaluated_utc": "2026-12-28T02:14:49.924024+00:00"
     },
     "1798387200000|PIEVERSE-USDT-SWAP|short_up|1": {
       "event_id": "1798387200000|PIEVERSE-USDT-SWAP|short_up|1",
@@ -10932,7 +11058,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 4.7057,
+      "horizon_close_price": 4.6139,
+      "directional_pct": -1.9508255944917896,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.8564081858172035,
+      "max_adverse_pct": 4.605053445821028,
+      "evaluated_utc": "2026-12-28T02:14:50.313722+00:00"
     },
     "1798387200000|PUMP-USDT-SWAP|short_up|1": {
       "event_id": "1798387200000|PUMP-USDT-SWAP|short_up|1",
@@ -10969,7 +11104,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.003306,
+      "horizon_close_price": 0.003394,
+      "directional_pct": 2.661826981246218,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.958862673926202,
+      "max_adverse_pct": 2.0871143375680634,
+      "evaluated_utc": "2026-12-28T02:14:50.694379+00:00"
     },
     "1798387200000|ETH-USDT-SWAP|short_up|1": {
       "event_id": "1798387200000|ETH-USDT-SWAP|short_up|1",
@@ -11006,7 +11150,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 1599.01,
+      "horizon_close_price": 1591.79,
+      "directional_pct": -0.4515293838062373,
+      "direction_hit": "negative",
+      "max_favorable_pct": 1.201993733622686,
+      "max_adverse_pct": 1.1632197422154933,
+      "evaluated_utc": "2026-12-28T02:14:49.518261+00:00"
     },
     "1798387200000|SAHARA-USDT-SWAP|short_up|1": {
       "event_id": "1798387200000|SAHARA-USDT-SWAP|short_up|1",
@@ -11043,7 +11196,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.004479,
+      "horizon_close_price": 0.004426,
+      "directional_pct": -1.1832998437151132,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.20093770931011168,
+      "max_adverse_pct": 2.9024335789238798,
+      "evaluated_utc": "2026-12-28T02:14:51.073017+00:00"
     },
     "1798387200000|UP-USDT-SWAP|short_down|1": {
       "event_id": "1798387200000|UP-USDT-SWAP|short_down|1",
@@ -11080,7 +11242,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.03582,
+      "horizon_close_price": 0.03506,
+      "directional_pct": 2.1217197096593976,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.890563930764936,
+      "max_adverse_pct": 0.3629257398101826,
+      "evaluated_utc": "2026-12-28T02:14:51.498593+00:00"
     },
     "1798387200000|STRK-USDT-SWAP|short_down|1": {
       "event_id": "1798387200000|STRK-USDT-SWAP|short_down|1",
@@ -11117,7 +11288,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.06127,
+      "horizon_close_price": 0.06036,
+      "directional_pct": 1.485229312877434,
+      "direction_hit": "positive",
+      "max_favorable_pct": 3.3132038518034923,
+      "max_adverse_pct": 1.7137261302431872,
+      "evaluated_utc": "2026-12-28T02:14:51.303715+00:00"
     },
     "1798387200000|ADA-USDT-SWAP|short_down|1": {
       "event_id": "1798387200000|ADA-USDT-SWAP|short_down|1",
@@ -11154,7 +11334,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.126,
+      "horizon_close_price": 0.1254,
+      "directional_pct": 0.4761904761904634,
+      "direction_hit": "positive",
+      "max_favorable_pct": 1.5079365079365026,
+      "max_adverse_pct": 1.1904761904761862,
+      "evaluated_utc": "2026-12-28T02:14:49.327413+00:00"
     },
     "1798387200000|PI-USDT-SWAP|short_down|1": {
       "event_id": "1798387200000|PI-USDT-SWAP|short_down|1",
@@ -11191,7 +11380,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.05618,
+      "horizon_close_price": 0.0562,
+      "directional_pct": -0.03559985760057671,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.42719829120684283,
+      "max_adverse_pct": 1.370594517621937,
+      "evaluated_utc": "2026-12-28T02:14:50.128454+00:00"
     },
     "1798387200000|MAGIC-USDT-SWAP|short_down|1": {
       "event_id": "1798387200000|MAGIC-USDT-SWAP|short_down|1",
@@ -11228,7 +11426,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.07776,
+      "horizon_close_price": 0.07712,
+      "directional_pct": 0.8230452674897193,
+      "direction_hit": "positive",
+      "max_favorable_pct": 1.4017489711934061,
+      "max_adverse_pct": 0.21862139917696588,
+      "evaluated_utc": "2026-12-28T02:14:49.729346+00:00"
     },
     "1798387200000|2Z-USDT-SWAP|short_down|1": {
       "event_id": "1798387200000|2Z-USDT-SWAP|short_down|1",
@@ -11265,7 +11472,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-27T16:15:00+00:00",
       "due_close_utc": "2026-12-27T22:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798424077606,
+      "reference_price": 0.01302,
+      "horizon_close_price": 0.01279,
+      "directional_pct": 1.7665130568356502,
+      "direction_hit": "positive",
+      "max_favorable_pct": 2.2273425499231947,
+      "max_adverse_pct": 0,
+      "evaluated_utc": "2026-12-28T02:14:49.137333+00:00"
     },
     "1798387200000|RIVER-USDT-SWAP|medium_up|1": {
       "event_id": "1798387200000|RIVER-USDT-SWAP|medium_up|1",
