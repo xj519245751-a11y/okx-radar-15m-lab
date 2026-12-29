@@ -1,23 +1,23 @@
 {
   "schema": "okx-quality-report-v1",
-  "run_id": "52418874489",
-  "as_of_utc": "2026-12-29T00:41:13.724000+00:00",
+  "run_id": "52524272617",
+  "as_of_utc": "2026-12-29T12:50:28.203000+00:00",
   "health": {
     "expected_15m_slots_last_24h": 96,
-    "observed_15m_slots": 5,
-    "missing_15m_slots": 91,
-    "coverage_fraction": 0.052083333333333336,
-    "latest_confirmed_close_utc": "2026-12-29T00:00:00+00:00",
-    "latest_scan_age_minutes": 41.2,
+    "observed_15m_slots": 4,
+    "missing_15m_slots": 92,
+    "coverage_fraction": 0.041666666666666664,
+    "latest_confirmed_close_utc": "2026-12-29T11:15:00+00:00",
+    "latest_scan_age_minutes": 95.5,
     "status": "recent_scan",
     "expected_review_slots_last_24h": 4,
     "captured_review_slots": 1,
     "missing_review_slots": 3
   },
   "maturity": {
-    "query_groups": 48,
+    "query_groups": 0,
     "deferred_query_groups": 0,
-    "new_evaluated": 72
+    "new_evaluated": 0
   },
   "cohorts": 9,
   "events": 638,
