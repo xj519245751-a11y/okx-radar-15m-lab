@@ -23177,7 +23177,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.10531,
+      "horizon_close_price": 0.10412,
+      "directional_pct": -1.129997151267681,
+      "direction_hit": "negative",
+      "max_favorable_pct": 4.728895641439568,
+      "max_adverse_pct": 10.369385623397587,
+      "evaluated_utc": "2027-01-01T12:58:25.809710+00:00"
     },
     "1798689600000|STRK-USDT-SWAP|medium_up|1": {
       "event_id": "1798689600000|STRK-USDT-SWAP|medium_up|1",
@@ -23214,7 +23223,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.08393,
+      "horizon_close_price": 0.07904,
+      "directional_pct": -5.826283807935195,
+      "direction_hit": "negative",
+      "max_favorable_pct": 1.6561420231144819,
+      "max_adverse_pct": 12.141069939235082,
+      "evaluated_utc": "2027-01-01T12:58:27.076486+00:00"
     },
     "1798689600000|NEAR-USDT-SWAP|medium_up|1": {
       "event_id": "1798689600000|NEAR-USDT-SWAP|medium_up|1",
@@ -23251,7 +23269,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 2.642,
+      "horizon_close_price": 2.511,
+      "directional_pct": -4.958364875094611,
+      "direction_hit": "negative",
+      "max_favorable_pct": 2.1196063588190706,
+      "max_adverse_pct": 6.6616199848599456,
+      "evaluated_utc": "2027-01-01T12:58:26.526465+00:00"
     },
     "1798689600000|BIO-USDT-SWAP|medium_up|1": {
       "event_id": "1798689600000|BIO-USDT-SWAP|medium_up|1",
@@ -23288,7 +23315,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.01445,
+      "horizon_close_price": 0.01363,
+      "directional_pct": -5.674740484429064,
+      "direction_hit": "negative",
+      "max_favorable_pct": 2.560553633217988,
+      "max_adverse_pct": 9.480968858131488,
+      "evaluated_utc": "2027-01-01T12:58:25.632879+00:00"
     },
     "1798689600000|PENGU-USDT-SWAP|medium_up|1": {
       "event_id": "1798689600000|PENGU-USDT-SWAP|medium_up|1",
@@ -23325,7 +23361,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.003785,
+      "horizon_close_price": 0.00356,
+      "directional_pct": -5.944517833553508,
+      "direction_hit": "negative",
+      "max_favorable_pct": 1.4266842800528368,
+      "max_adverse_pct": 8.745046235138709,
+      "evaluated_utc": "2027-01-01T12:58:26.699554+00:00"
     },
     "1798689600000|IMX-USDT-SWAP|medium_up|1": {
       "event_id": "1798689600000|IMX-USDT-SWAP|medium_up|1",
@@ -23362,7 +23407,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.07199,
+      "horizon_close_price": 0.07065,
+      "directional_pct": -1.8613696346714725,
+      "direction_hit": "negative",
+      "max_favorable_pct": 4.125572996249471,
+      "max_adverse_pct": 3.625503542158637,
+      "evaluated_utc": "2027-01-01T12:58:26.079174+00:00"
     },
     "1798689600000|ARKM-USDT-SWAP|medium_up|1": {
       "event_id": "1798689600000|ARKM-USDT-SWAP|medium_up|1",
@@ -23399,7 +23453,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.06379,
+      "horizon_close_price": 0.05995,
+      "directional_pct": -6.01975231227464,
+      "direction_hit": "negative",
+      "max_favorable_pct": 1.5206145163818796,
+      "max_adverse_pct": 6.631133406490042,
+      "evaluated_utc": "2027-01-01T12:58:25.285838+00:00"
     },
     "1798689600000|TRUST-USDT-SWAP|medium_down|1": {
       "event_id": "1798689600000|TRUST-USDT-SWAP|medium_down|1",
@@ -23436,7 +23499,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.06109,
+      "horizon_close_price": 0.0672,
+      "directional_pct": -10.001636929120972,
+      "direction_hit": "negative",
+      "max_favorable_pct": 3.8631527254869846,
+      "max_adverse_pct": 18.595514814208556,
+      "evaluated_utc": "2027-01-01T12:58:27.249051+00:00"
     },
     "1798689600000|XRP-USDT-SWAP|medium_down|1": {
       "event_id": "1798689600000|XRP-USDT-SWAP|medium_down|1",
@@ -23473,7 +23545,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.7692,
+      "horizon_close_price": 0.7402,
+      "directional_pct": 3.7701508060322464,
+      "direction_hit": "positive",
+      "max_favorable_pct": 4.875195007800304,
+      "max_adverse_pct": 0.23400936037440978,
+      "evaluated_utc": "2027-01-01T12:58:27.428130+00:00"
     },
     "1798689600000|BASED-USDT-SWAP|medium_down|1": {
       "event_id": "1798689600000|BASED-USDT-SWAP|medium_down|1",
@@ -23510,7 +23591,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.05763,
+      "horizon_close_price": 0.05573,
+      "directional_pct": 3.296893978830473,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.795592573312513,
+      "max_adverse_pct": 2.62016310949158,
+      "evaluated_utc": "2027-01-01T12:58:25.458696+00:00"
     },
     "1798689600000|SHIB-USDT-SWAP|medium_down|1": {
       "event_id": "1798689600000|SHIB-USDT-SWAP|medium_down|1",
@@ -23547,7 +23637,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 3.092e-06,
+      "horizon_close_price": 2.963e-06,
+      "directional_pct": 4.1720569210866865,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.756791720569221,
+      "max_adverse_pct": 0.582147477360917,
+      "evaluated_utc": "2027-01-01T12:58:26.873341+00:00"
     },
     "1798689600000|MOVE-USDT-SWAP|medium_down|1": {
       "event_id": "1798689600000|MOVE-USDT-SWAP|medium_down|1",
@@ -23584,7 +23683,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.003758,
+      "horizon_close_price": 0.003638,
+      "directional_pct": 3.1931878658861046,
+      "direction_hit": "positive",
+      "max_favorable_pct": 5.055880787653011,
+      "max_adverse_pct": 0.39914848323576724,
+      "evaluated_utc": "2027-01-01T12:58:26.354729+00:00"
     },
     "1798689600000|ALLO-USDT-SWAP|medium_down|1": {
       "event_id": "1798689600000|ALLO-USDT-SWAP|medium_down|1",
@@ -23621,7 +23729,16 @@
       "hours": 24,
       "reference_open_utc": "2026-12-31T04:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.16775,
+      "horizon_close_price": 0.16747,
+      "directional_pct": 0.16691505216095415,
+      "direction_hit": "positive",
+      "max_favorable_pct": 3.576751117734722,
+      "max_adverse_pct": 2.0029806259314498,
+      "evaluated_utc": "2027-01-01T12:58:25.109588+00:00"
     },
     "1798689600000|CC-USDT-SWAP|long_up|1": {
       "event_id": "1798689600000|CC-USDT-SWAP|long_up|1",
@@ -24139,7 +24256,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.05791,
+      "horizon_close_price": 0.05862,
+      "directional_pct": 1.2260404075289166,
+      "direction_hit": "positive",
+      "max_favorable_pct": 2.383008116042129,
+      "max_adverse_pct": 0.4489725436021441,
+      "evaluated_utc": "2027-01-01T12:58:29.113729+00:00"
     },
     "1798754400000|CHIP-USDT-SWAP|short_up|1": {
       "event_id": "1798754400000|CHIP-USDT-SWAP|short_up|1",
@@ -24176,7 +24302,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.02212,
+      "horizon_close_price": 0.02234,
+      "directional_pct": 0.994575045207946,
+      "direction_hit": "positive",
+      "max_favorable_pct": 1.5822784810126667,
+      "max_adverse_pct": 1.9891500904159143,
+      "evaluated_utc": "2027-01-01T12:58:27.783067+00:00"
     },
     "1798754400000|HYPE-USDT-SWAP|short_up|1": {
       "event_id": "1798754400000|HYPE-USDT-SWAP|short_up|1",
@@ -24213,7 +24348,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 70.948,
+      "horizon_close_price": 70.146,
+      "directional_pct": -1.1304053673112602,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.40170265546599637,
+      "max_adverse_pct": 2.0268365563511193,
+      "evaluated_utc": "2027-01-01T12:58:28.131336+00:00"
     },
     "1798754400000|TURBO-USDT-SWAP|short_up|1": {
       "event_id": "1798754400000|TURBO-USDT-SWAP|short_up|1",
@@ -24250,7 +24394,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.0005364,
+      "horizon_close_price": 0.0005325,
+      "directional_pct": -0.727069351230436,
+      "direction_hit": "negative",
+      "max_favorable_pct": 2.9455630126770993,
+      "max_adverse_pct": 6.040268456375841,
+      "evaluated_utc": "2027-01-01T12:58:29.642378+00:00"
     },
     "1798754400000|TRIA-USDT-SWAP|short_up|1": {
       "event_id": "1798754400000|TRIA-USDT-SWAP|short_up|1",
@@ -24287,7 +24440,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.00348,
+      "horizon_close_price": 0.003334,
+      "directional_pct": -4.195402298850571,
+      "direction_hit": "negative",
+      "max_favorable_pct": 1.9252873563218253,
+      "max_adverse_pct": 13.074712643678165,
+      "evaluated_utc": "2027-01-01T12:58:29.291094+00:00"
     },
     "1798754400000|KMNO-USDT-SWAP|short_up|1": {
       "event_id": "1798754400000|KMNO-USDT-SWAP|short_up|1",
@@ -24324,7 +24486,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.01977,
+      "horizon_close_price": 0.02049,
+      "directional_pct": 3.6418816388467556,
+      "direction_hit": "positive",
+      "max_favorable_pct": 9.003540718259995,
+      "max_adverse_pct": 0.7587253414264028,
+      "evaluated_utc": "2027-01-01T12:58:28.495361+00:00"
     },
     "1798754400000|PEPE-USDT-SWAP|short_down|1": {
       "event_id": "1798754400000|PEPE-USDT-SWAP|short_down|1",
@@ -24361,7 +24532,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 3.742e-06,
+      "horizon_close_price": 3.7268e-06,
+      "directional_pct": 0.4061998931052857,
+      "direction_hit": "positive",
+      "max_favorable_pct": 0.8925708177445202,
+      "max_adverse_pct": 0.37145911277391974,
+      "evaluated_utc": "2027-01-01T12:58:28.850014+00:00"
     },
     "1798754400000|ONDO-USDT-SWAP|short_down|1": {
       "event_id": "1798754400000|ONDO-USDT-SWAP|short_down|1",
@@ -24398,7 +24578,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.1353,
+      "horizon_close_price": 0.1371,
+      "directional_pct": -1.3303769401330268,
+      "direction_hit": "negative",
+      "max_favorable_pct": 1.1086474501108667,
+      "max_adverse_pct": 2.6607538802660757,
+      "evaluated_utc": "2027-01-01T12:58:28.668514+00:00"
     },
     "1798754400000|EDEN-USDT-SWAP|short_down|1": {
       "event_id": "1798754400000|EDEN-USDT-SWAP|short_down|1",
@@ -24435,7 +24624,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.04646,
+      "horizon_close_price": 0.04696,
+      "directional_pct": -1.076194575979339,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.64571674558761,
+      "max_adverse_pct": 1.5927679724494048,
+      "evaluated_utc": "2027-01-01T12:58:27.958607+00:00"
     },
     "1798754400000|AVNT-USDT-SWAP|short_down|1": {
       "event_id": "1798754400000|AVNT-USDT-SWAP|short_down|1",
@@ -24472,7 +24670,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.04152,
+      "horizon_close_price": 0.04263,
+      "directional_pct": -2.673410404624277,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.6262042389210132,
+      "max_adverse_pct": 5.298651252408471,
+      "evaluated_utc": "2027-01-01T12:58:27.607658+00:00"
     },
     "1798754400000|TRUMP-USDT-SWAP|short_down|1": {
       "event_id": "1798754400000|TRUMP-USDT-SWAP|short_down|1",
@@ -24509,7 +24716,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.7301,
+      "horizon_close_price": 0.7358,
+      "directional_pct": -0.7807149705519878,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0.13696753869333333,
+      "max_adverse_pct": 1.8764552800986323,
+      "evaluated_utc": "2027-01-01T12:58:29.463145+00:00"
     },
     "1798754400000|IRYS-USDT-SWAP|short_down|1": {
       "event_id": "1798754400000|IRYS-USDT-SWAP|short_down|1",
@@ -24546,7 +24762,16 @@
       "hours": 6,
       "reference_open_utc": "2026-12-31T22:15:00+00:00",
       "due_close_utc": "2027-01-01T04:15:00+00:00",
-      "status": "pending"
+      "status": "evaluated",
+      "attempts": 1,
+      "last_attempt_ms": 1798808304859,
+      "reference_price": 0.01213,
+      "horizon_close_price": 0.01248,
+      "directional_pct": -2.885408079142615,
+      "direction_hit": "negative",
+      "max_favorable_pct": 0,
+      "max_adverse_pct": 3.6273701566364336,
+      "evaluated_utc": "2027-01-01T12:58:28.316974+00:00"
     },
     "1798754400000|PI-USDT-SWAP|medium_up|1": {
       "event_id": "1798754400000|PI-USDT-SWAP|medium_up|1",
